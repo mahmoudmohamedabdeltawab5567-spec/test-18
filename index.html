@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="shortcut icon" href="./images/icon-wind.png" type="image/x-icon">
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+
+
+ <!-- ========== Start navbar ========== -->
+<nav class="navbar my-nav navbar-expand-lg bg-dark py-5  navbar-dark  ">
+  <div class="container">
+
+    <!-- <a class="navbar-brand ms-auto" href="#">Navbar</a> -->
+
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse nav-image navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav  me-auto d-flex flex-wrap align-items-center justify-content-center">
+        <div class="image">
+          <a href="#"><img class="w-100 pt-2" src="./images/logo.png" alt=""></a>
+        </div>
+        <div class="text text-white pt-2">
+          <h1>Weather</h1>
+          <p>tagline goes here</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto ">
+        <a class="nav-link active mx-3 d-flex justify-content-center align-items-center"  href="#">Home</a>
+        <a class="nav-link mx-3 d-flex justify-content-center align-items-center" href="#">News</a>
+        <a class="nav-link mx-3 d-flex justify-content-center align-items-center" href="#">Live Cameras</a>
+        <a class="nav-link mx-3 d-flex justify-content-center align-items-center" href="#">Photos</a>
+        <a class="nav-link mx-3 d-flex justify-content-center align-items-center" href="#">Contact</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+ <!-- ========== End navbar ========== -->
+
+
+ <!-- ========== Start ========== -->
+
+ <div class="light-container">
+  <div class="box-container">
+    
+   
+    <div class="py-5 d-flex position-relative  justify-content-center  align-items-center gap-3">
+      <input class="form-control my-input position-relative  py-3 px-4 rounded-5" type="text" id="searchInput" placeholder="Find Your Location...."> 
+      <button id="btnElement" class=" py-3 px-5 rounded-5  ">Show</button>
+    </div> 
+    
+    
+
+
+    <div class="container">
+      <div class="row g-0" id="rowData">
+       
+        <div class="col-md-4">
+          <div class="">
+            <div id="today_date" class="tittle d-flex justify-content-between p-2">
+              <p id="today_date_day_name" class="">Thursday</p>
+              <span>
+                <span id="today_date_day_nubmber">22</span>
+                <span id="today_date_day_month">October</span>
+              </span>
+            </div>
+
+            <div class=" bttc">
+              <h4 id="today_location" class="py-5 fs-4 px-3">cairo</h4>
+
+              <div class="mx-2 d-flex justify-content-between align-items-center">
+
+                <span class="display-2 text-white fw-bold">
+                  <span id="today_temp">20</span>
+                  <span><sup>o</sup>C</span>
+                </span>
+
+                <img id="today_condition_img" class="me-3" src="./images/113.png" alt="...">
+
+              </div>
+
+              <p class="mx-2 my-4 text-info" id="today_condition_text">Clear</p>
+
+              <div class="item-footer rounded-bottom-2 mx-2 d-flex gap-5 my-5 pb-4 ">
+                <div class="d-flex flex-wrap align-items-center">
+                  
+                  <img src="./images/icon-umberella.png" alt="..">
+                  <p class="m-0 p-0 ps-2" id="humidity">20%</p>
+                </div>
+                 <div class="d-flex flex-wrap justify-content-center align-items-center">
+                  
+                  <img src="./images/icon-wind.png" alt="..">
+                  <p class="m-0 p-0 ps-2" id="wind">18 km/h</p>
+                </div>
+                 <div class="d-flex flex-wrap align-items-center">
+                  
+                  <img src="./images/icon-compass.png" alt="..">
+                  <p class="m-0 p-0 ps-2 " id="wind_dir">East</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+          
+        </div>
+         
+
+        <div class="col-md-4 m-0">
+
+          <div class="title text-center p-2" id="tomorrow_date">
+            <p class="next_day_name">sunday</p>
+          </div>
+          
+          <div class="item-content text-center" id="tomorrow">
+            <img class="p-4 next_condition_img" src="./images/113.png" alt="">
+            <h3 class="text-white ">
+              <span class="next_max_temp">31</span>
+              <span><sup>o</sup>C</span>
+            </h3>
+
+            <h5 class=" text-white pt-3">
+
+              <span class="next_min_temp">31</span>
+              <span><sup>o</sup>C</span>
+
+            </h5>
+
+            <p class="next_condition_text p-5 text-info m-5">Partly cloudy</p>
+
+          </div>
+
+          
+
+        </div>
+        
+        
+        <div class="col-md-4 m-0">
+
+          <div class="titlle text-center p-2" id="tomorrow_date">
+            <p class="next_day_name">wensday</p>
+          </div>
+          
+          <div class="item-content-2 text-center" id="tomorrow">
+            <img class="p-4 next_condition_img" src="./images/113.png" alt="">
+            <h3 class="text-white ">
+              <span class="next_max_temp">31</span>
+              <span><sup>o</sup>C</span>
+            </h3>
+
+            <h5 class=" text-white pt-3">
+
+              <span class="next_min_temp">31</span>
+              <span><sup>o</sup>C</span>
+
+            </h5>
+
+            <p class="next_condition_text p-5 text-info m-5">Partly cloudy</p>
+
+          </div>
+
+          
+
+        </div>
+
+      </div>
+    </div>
+
+    
+
+  </div>
+ 
+ </div>
+ <!-- ========== End ========== -->
+
+
+ <footer class="footer  py-5 ">
+
+  <div class=" p-5">
+    
+<div class="row g-3 ">
+      <div class="col-md-8 position-relative">
+        <div class="py-5 d-flex   justify-content-center  align-items-center gap-3">
+      <input class="form-control my-input   py-3 px-4 rounded-5" type="text" id="searchInput" placeholder="Find Your Location...."> 
+      <button id="btnElement" class=" py-3 px-5 rounded-5  ">Show</button>
+
+     
+    </div> 
+     <p class="text-white prag">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+      </div>
+
+      <div class="col-md-3">
+
+        <div class="icons py-5 my-2   test-3">
+          <a  href="#"><i class="fa-brands  fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+      </div>
+
+    </div>
+    
+  </div>
+
+ </footer>
+
+ 
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
